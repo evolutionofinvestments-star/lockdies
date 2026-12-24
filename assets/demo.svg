@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440">
+<rect width="1200" height="440" fill="#0d1117"/>
+<rect width="1200" height="8" fill="#f85149"/>
+<text x="48" y="84" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="54" font-weight="700" fill="#e6edf3">lockdies</text>
+<text x="48" y="128" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="28" fill="#8b949e">Green locally. Dies at npm ci.</text>
+<text x="1152" y="84" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="40" font-weight="700" fill="#f85149">DIES AT INSTALL</text>
+<text x="1152" y="128" text-anchor="end" font-family="ui-monospace,Menlo,monospace" font-size="22" fill="#8b949e">4 errors · 0 warnings · 2 deps</text>
+<text x="48" y="196" font-family="ui-monospace,Menlo,monospace" font-size="19" fill="#e6edf3">✗ [multiple-lockfiles] package-lock.json, yarn.lock</text>
+<text x="48" y="230" font-family="ui-monospace,Menlo,monospace" font-size="19" fill="#e6edf3">✗ [lock-fix-not-staged] package-lock.json</text>
+<text x="48" y="264" font-family="ui-monospace,Menlo,monospace" font-size="19" fill="#e6edf3">✗ [staged-snapshot-drift] package.json</text>
+<text x="48" y="298" font-family="ui-monospace,Menlo,monospace" font-size="19" fill="#e6edf3">✗ [staged-snapshot-drift] package.json</text>
+
+<text x="48" y="404" font-family="ui-monospace,Menlo,monospace" font-size="20" fill="#8b949e">npx lockdies --demo</text>
+</svg>
